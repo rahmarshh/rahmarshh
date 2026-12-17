@@ -1,9 +1,9 @@
 <!-- BANNER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4776E6,100:8E54E9&height=220&section=header&text=Hi,%20I'm%20Rahma&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Informatics%20Student%20%7C%20UI/UX%20%26%20Front-end%20Enthusiast&descSize=18&descAlignY=60" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" />
 
 <!-- TEKS KETIK ANIMASI -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=8E54E9&center=true&vCenter=true&width=560&lines=Merancang+tampilan+yang+nyaman+dilihat;Membangun+antarmuka+web+yang+rapi;Terus+belajar+backend+%26+machine+learning" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=8E54E9&center=true&vCenter=true&width=560&lines=Merancang+tampilan+yang+nyaman+dilihat;Membangun+antarmuka+web+yang+rapi;Terus+belajar+backend" alt="Typing SVG" />
 </p>
 
 ---
