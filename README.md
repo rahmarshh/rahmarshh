@@ -9,15 +9,15 @@
 
 ## 👩‍💻 About Me
 
-Halo! Aku **Rahma**, mahasiswa **Teknik Informatika di Universitas Pamulang** yang senang merancang tampilan antarmuka web yang rapi, nyaman dilihat, dan mudah digunakan. Selain ngulik sisi visual dan *front-end*, aku juga tertarik memahami alur kerja sistem, logika pemecahan masalah, serta terus mengeksplorasi *backend development* dan *machine learning* lewat berbagai proyek kuliah maupun eksperimen mandiri.
+Hi! I'm **Rahma**, an **Informatics Engineering student at Universitas Pamulang** who loves designing clean, comfortable, and user-friendly web interfaces. Beyond the visual and *front-end* side, I'm also interested in understanding system workflows, problem-solving logic, and continuously exploring *backend development* and *machine learning* through coursework and personal experiments.
 
-| Fokus | Keterangan |
+| Focus | Description |
 | :--- | :--- |
-| 🎨 **UI & Interface** | Merancang tata letak dan tampilan antarmuka yang bersih serta *user-friendly* |
-| 💻 **Web Development** | Membangun halaman web terstruktur dan responsif |
-| 🧠 **Logic & System Flow** | Senang menyusun alur logika, analisis alur proses, dan pemecahan masalah |
-| 🌱 **Currently Exploring** | *Backend development*, *machine learning*, dan pengembangan aplikasi web |
-| 🤝 **Open To** | Kolaborasi proyek web, *UI/interface*, serta diskusi seputar TI |
+| 🎨 **UI & Interface** | Designing clean, well-structured, and user-friendly layouts |
+| 💻 **Web Development** | Building responsive and organized web pages |
+| 🧠 **Logic & System Flow** | Enjoying logical workflows, process analysis, and problem-solving |
+| 🌱 **Currently Exploring** | Backend development, machine learning, and web application development |
+| 🤝 **Open To** | Web project collaborations, UI/interface design, and tech discussions |
 
 ---
 
