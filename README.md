@@ -1,8 +1,8 @@
 <!-- BANNER -->
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0b132b,50:1c2541,100:3a506b&height=190&section=header&text=Hi%2C%20I'm%20Rahma&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=43&desc=Informatics%20Engineering%20Student&descSize=18&descAlignY=63&descColor=64dfdf" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=slice&color=0:09121a,50:132639,100:1c3a54&height=220&section=header&text=Hi%2C%20I'm%20Rahma&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=42&desc=Informatics%20Engineering%20Student&descSize=19&descAlignY=62&descColor=82c91e" width="100%" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=64dfdf&center=true&vCenter=true&width=560&lines=Designing+clean+and+comfortable+UI;Building+neat+web+interfaces;Exploring+backend+development" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=82c91e&center=true&vCenter=true&width=560&lines=Designing+clean+and+comfortable+UI;Building+neat+web+interfaces;Exploring+backend+development" alt="Typing SVG" />
 </p>
 
 ---
