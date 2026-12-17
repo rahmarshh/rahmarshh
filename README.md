@@ -1,5 +1,5 @@
 <!-- BANNER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=220&section=header&text=Halo%2C%20aku%20Rahma&fontSize=50&fontColor=ffffff&fontAlignY=40" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8E54E9,100:FF6B9D&height=230&section=header&text=Halo%2C%20aku%20Rahma&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=UI%2FUX%20%26%20Front-end%20Enthusiast&descSize=20&descAlignY=60" width="100%" />
 <!-- TEKS KETIK ANIMASI -->
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=8E54E9&center=true&vCenter=true&width=560&lines=Merancang+tampilan+yang+nyaman+dilihat;Membangun+antarmuka+web+yang+rapi;Terus+belajar+backend" alt="Typing SVG" />
