@@ -4,6 +4,7 @@
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=74c0fc&center=true&vCenter=true&width=560&lines=Designing+clean+and+comfortable+UI;Building+neat+web+interfaces;Exploring+backend+development" alt="Typing SVG" />
 </p>
+
 ---
 
 ## 👩‍💻 About Me
