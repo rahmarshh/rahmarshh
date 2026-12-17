@@ -1,5 +1,5 @@
 <!-- BANNER -->
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0d1b2a,50:1b263b,100:415a77&height=180&section=header&text=Hi%2C%20I'm%20Rahma&fontSize=52&fontColor=e0e1dd&animation=fadeIn&fontAlignY=42&desc=Informatics%20Engineering%20Student&descSize=18&descAlignY=66&descColor=778da9" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1b2a,50:1b263b,100:415a77&height=200&section=header&text=Hi%2C%20I'm%20Rahma&fontSize=52&fontColor=e0e1dd&animation=fadeIn&fontAlignY=38&desc=Informatics%20Engineering%20Student&descSize=18&descAlignY=58&descColor=778da9" width="100%" />
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=7CC6FE&center=true&vCenter=true&width=560&lines=Designing+clean+and+comfortable+UI;Building+neat+web+interfaces;Exploring+backend+development" alt="Typing SVG" />
