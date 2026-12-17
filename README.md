@@ -1,6 +1,8 @@
 <!-- BANNER -->
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0F2027,50:203A43,100:2C5364&height=240&section=header&text=Hi%2C%20I'm%20Rahma&fontSize=58&fontColor=00E5FF&animation=blink&fontAlignY=45&desc=Informatics%20Student&descSize=20&descAlignY=65&descColor=ffffff" width="100%" /><p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=8E54E9&center=true&vCenter=true&width=560&lines=Merancang+tampilan+yang+nyaman+dilihat;Membangun+antarmuka+web+yang+rapi;Terus+belajar+backend" alt="Typing SVG" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1b2a,50:1b263b,100:415a77&height=200&section=header&text=Hi%2C%20I'm%20Rahma&fontSize=52&fontColor=e0e1dd&animation=fadeIn&fontAlignY=38&desc=Informatics%20Engineering%20Student&descSize=18&descAlignY=58&descColor=778da9" width="100%" />
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=7CC6FE&center=true&vCenter=true&width=560&lines=Designing+clean+and+comfortable+UI;Building+neat+web+interfaces;Exploring+backend+development" alt="Typing SVG" />
 </p>
 
 ---
