@@ -1,6 +1,5 @@
 <!-- BANNER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" />
-
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=220&section=header&text=Halo%2C%20aku%20Rahma&fontSize=50&fontColor=ffffff&fontAlignY=40" width="100%" />
 <!-- TEKS KETIK ANIMASI -->
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=8E54E9&center=true&vCenter=true&width=560&lines=Merancang+tampilan+yang+nyaman+dilihat;Membangun+antarmuka+web+yang+rapi;Terus+belajar+backend" alt="Typing SVG" />
@@ -44,9 +43,10 @@ tampilan dan membangun antarmuka web.
 
 ## 🌐 Connect with Me
 <p align="center">
-  <a href="https://instagram.com/instagram.com/rahmarshh"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-  <a href="https://tiktok.com/tiktok.com/@rahmarshh"><img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" /></a>
-  <a href="https://linkedin.com/in/linkedin.com/in/rahma-dy/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?
+  <a href="https://instagram.com/rahmarshh"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+  <a href="https://tiktok.com/@rahmarshh"><img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" /></a>
+  <a href="https://linkedin.com/in/rahma-dy"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://facebook.com/USERNAME_FB"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" /></a>
 </p>
 
 <!-- FOOTER -->
