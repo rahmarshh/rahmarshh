@@ -1,35 +1,53 @@
-<h1 align="center">Hi, I'm Rahma 👋</h1>
-<p align="center">Informatics Student | UI/UX & Front-end Enthusiast</p>
+<!-- BANNER -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4776E6,100:8E54E9&height=220&section=header&text=Hi,%20I'm%20Rahma&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Informatics%20Student%20%7C%20UI/UX%20%26%20Front-end%20Enthusiast&descSize=18&descAlignY=60" width="100%" />
+
+<!-- TEKS KETIK ANIMASI -->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=8E54E9&center=true&vCenter=true&width=560&lines=Merancang+tampilan+yang+nyaman+dilihat;Membangun+antarmuka+web+yang+rapi;Terus+belajar+backend+%26+machine+learning" alt="Typing SVG" />
+</p>
 
 ---
 
 ## 👩‍💻 About Me
-Mahasiswa Teknik Informatika di Universitas Pamulang yang suka merancang
+Mahasiswa Teknik Informatika di **Universitas Pamulang** yang suka merancang
 tampilan dan membangun antarmuka web.
 
-- 🎨 **UI/UX & Mockup:** merancang tampilan sebelum dikodekan
-- 💻 **Front-end:** HTML, CSS, JavaScript
-- 🧠 **Algoritma:** suka berlatih logika dan pemecahan masalah
-- 🌱 **Currently learning:** Backend development & Machine Learning
-- 🤝 **Open to:** kolaborasi proyek web dan desain antarmuka
+| | |
+|---|---|
+| 🎨 **UI/UX & Mockup** | Merancang tampilan sebelum dikodekan |
+| 💻 **Front-end** | HTML, CSS, JavaScript |
+| 🧠 **Algoritma** | Suka berlatih logika dan pemecahan masalah |
+| 🌱 **Currently learning** | Backend development & Machine Learning |
+| 🤝 **Open to** | Kolaborasi proyek web dan desain antarmuka |
 
 ---
 
 ## 🛠️ Tech Stack
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+</p>
 
 ---
 
 ## 📊 GitHub Stats
-![Rahma's GitHub stats](https://github-readme-stats.vercel.app/api?username=rahmarshh&show_icons=true&theme=tokyonight)
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=rahmarshh&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rahmarshh&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
 
 ---
 
 ## 🌐 Connect with Me
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/USERNAME_IG)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/USERNAME_LINKEDIN)
+<p align="center">
+  <a href="https://instagram.com/instagram.com/rahmarshh"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+  <a href="https://tiktok.com/tiktok.com/@rahmarshh"><img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" /></a>
+  <a href="https://linkedin.com/in/linkedin.com/in/rahma-dy/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?
+</p>
+
+<!-- FOOTER -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8E54E9,100:4776E6&height=100&section=footer" width="100%" />
